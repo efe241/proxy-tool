@@ -1,0 +1,17 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Proxy Outputs
+proxies.json
+http.txt
+socks4.txt
+socks5.txt
+
+# Editor / OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
